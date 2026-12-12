@@ -207,7 +207,7 @@ vanaf deze week op donderdagmiddag vanaf 14.00 uur les
 | Dag | Project & Kennissessie |
 | --- | :--- |
 | ma  | `PRO` Teamcoach gesprek (20 minuten) per team (**GP & TM**)  |
-| di  |  SRON Excursie (**GP & TM**)|
+| di  | `PRO` SRON Excursie (**GP & TM**)|
 | wo  | `ESP` Game herkansing (**HS & MV**) en zelfstandig werken aan project |
 | do  | `ESP` Game herkansing (**TM & MV**) en zelfstandig werken aan project  |
 
