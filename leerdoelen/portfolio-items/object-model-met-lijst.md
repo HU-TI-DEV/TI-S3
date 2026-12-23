@@ -24,11 +24,9 @@ Een Object Model is een diagram dat laat zien hoe software objecten met afgebake
   uc afrekenen -> AfrekenControl
 - Laat de **directeuren niet pollen**. laat de **boundary sensor** objecten dat **zelf doen**. de sensoren sturen in de regel dus informatie (uitgaande **peilen vanuit de sensor**), ipv dat anderen er expliciet om vragen.
 - Een **entity object** kun je gebruiken om data te representeren.
-- Maak een **entity object** als de gegevens:
-  - Een unieke identiteit (id) hebben.
-  - Langdurig opgeslagen moeten worden (in bijvoorbeeld database of bestandssysteem)
-  - Een eigen levenscyclus hebben (aangemaakt, gewijzigd, verwijderd)
-- Maak geen entity object voor een eenvoudige struct/value object (zonder unieke id) voor het doorgeven van informatie.
+- Maak een **entity object** voor centrale, intern opgeslagen data waar gedeelde access naar is vanuit meerdere objecten
+- Maak **geen** entity object voor een eenvoudige struct/value object (zonder unieke id) voor het doorgeven van informatie.
+- Maak **geen** entity object voor externe dataopslag, zoals database en filestorage. Dat zijn boundary objecten.
 
 # Object lijst
 
