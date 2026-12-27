@@ -36,7 +36,7 @@ Doe iets 1, 2, en 3 zijn "snelle" dingen die de respectievelijke taken elke 100m
 
 Een mooie design-pattern om dat duidelijk en makkelijk te realiseren is het Handler-pattern (zie CleanRTOS Handler video).
 
-**Pas daarom altijd sequentiele cohesie toe waar van toepassing.**
+**Pas daarom altijd temporele cohesie toe waar van toepassing.**
 
 ### Control Cohesie
 
