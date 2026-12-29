@@ -2,6 +2,7 @@
 
 ## Criteria 
 - **In sync** met het **klassediagram** en **STD** welke aan de klasse ten grondslag ligt.
+- Gebruik voor de STD states (een loop met-) een **switch statement** (erin), welke de state selecteert.
 - Elke **`<<isActive>>`** klasse moet **afgeleid** zijn van (CleanRTOS) Task, en heeft een **main()** functie met een infinite loop.
 - Als je op **meerdere waitables** tegelijk wacht (tot een of meerdere ervan vuren), gebruik dan **waitAny** gevolgd door **hasFired**. hasFired gebruikt de laastste info van een waitAny aanroep.
 - Een **enum** om de toestanden mee te duiden.
